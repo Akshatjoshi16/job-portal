@@ -1,0 +1,16 @@
+# Backend
+job-portal-backend/target/
+job-portal-backend/.mvn/
+job-portal-backend/*.log
+
+# Frontend
+job-portal-frontend/node_modules/
+job-portal-frontend/dist/
+
+# Env files
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
